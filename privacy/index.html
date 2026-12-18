@@ -12,7 +12,7 @@
 <header><img src="../icon.png" alt=""><a href="../">Greater Faith Bible</a></header>
 
 <h1>Privacy Policy</h1>
-<p class="muted">Effective December 15, 2026</p>
+<p class="muted">Effective December 17, 2026</p>
 
 <p>Greater Faith Bible is a free Bible study app made by Greater Faith Apostolic Church in Ironton,
 Ohio (“we”, “us”). This policy explains what information the app collects, why, and the choices you
@@ -21,8 +21,8 @@ track you, and we never sell your information.</p>
 
 <h2>Using the app without an account</h2>
 <p>Reading, searching, highlights, notes, bookmarks, reading plans and settings all work without an
-account. When you aren’t signed in, everything you create stays only on your phone. We don’t receive it. The one exception is
-notifications, if you turn them on (see below).</p>
+account. When you aren’t signed in, everything you create stays only on your phone. We don’t receive it. There are three exceptions:
+notifications, if you turn them on, the Bible versions that need the internet, and the audio Bible. All are explained below.</p>
 
 <h2>Information we collect if you create an account</h2>
 <p>An account is optional. If you create one, we store:</p>
@@ -83,7 +83,13 @@ information for advertising, profiling or marketing, and we don’t send newslet
 <h2>Services that help run the app</h2>
 <p>We use a small number of service providers, who handle data only to provide their service to us:</p>
 <ul>
-  <li><strong>Supabase</strong> stores accounts and synced study data and handles sign-in.</li>
+  <li><strong>Supabase</strong> stores accounts and synced study data, handles sign-in and delivers the audio Bible. When you
+    listen, the recording downloads from Supabase, whose servers keep short-lived technical logs of downloads that include your
+    phone’s internet address. We don’t use them to see what anyone listens to.</li>
+  <li><strong>API.Bible and Crossway</strong> provide the text of the NKJV, NLT, AMP (API.Bible) and ESV (Crossway). When you
+    open a chapter in one of these versions, the app asks our server for it, and our server gets it from them. They don’t
+    receive your name, your account or your phone’s address, and we don’t save which chapters you open this way. The KJV, BSB,
+    ASV and YLT are stored on your phone and don’t need a connection.</li>
   <li><strong>Resend</strong> sends the emails with your sign-in and password-reset codes.</li>
   <li><strong>Expo, Apple and Google</strong> deliver notifications from the church, if you turn them on.
     They receive your phone’s delivery address and the text of the notification.</li>
