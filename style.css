@@ -28,3 +28,26 @@ a { color: var(--accent); }
 }
 footer { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 16px; font-size: 15px; }
 footer a { margin-right: 16px; }
+
+/* Home page: store buttons */
+.stores { display: grid; gap: 12px; margin: 20px 0; }
+.store {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+  background: var(--navy); color: #fff; text-decoration: none; border: 1px solid #56b8eb;
+  border-radius: 14px; padding: 16px 20px;
+}
+.store strong { font-size: 22px; }
+.store span { color: #a9dcf7; }
+.store:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.qr, .scan { display: none; }
+.shot { display: block; width: 240px; height: auto; margin: 28px auto; border-radius: 30px; border: 6px solid #000; }
+@media (min-width: 720px) {
+  .get { display: grid; grid-template-columns: 1fr 220px; gap: 36px; align-items: start; }
+  .stores { grid-template-columns: 1fr 1fr; }
+  .store { padding: 14px 16px; }
+  .store strong { font-size: 19px; }
+  .store span { font-size: 15px; }
+  .qr { display: block; width: 100%; margin-top: 12px; border-radius: 12px; }
+  .scan { display: block; }
+  .shot { width: 220px; margin: 0; }
+}
